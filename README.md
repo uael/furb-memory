@@ -5,7 +5,7 @@ The memory files of a project for [furb](https://github.com/uael/furb). It tells
 
 furb carries this kit and turns it on by default, so you install nothing to use it.
 
-- A chain starts with the memory of your config folder, then that of each folder down to its working directory.
+- A chain starts with your memory in `~/.agents` and in your config folder, then that of each folder down to its working directory.
 - When the chain reads or writes a file in a folder below, it reads the memory of each folder on the way.
 - A memory file comes whole the first time. After a change, only the lines that changed come.
 - `AGENTS.local.md` or `CLAUDE.local.md` holds what is true on one machine alone. Keep it out of git.
